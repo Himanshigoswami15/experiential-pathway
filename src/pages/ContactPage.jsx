@@ -8,7 +8,6 @@ export default function ContactPage() {
   const phone = contact.phone || '09257001999';
   const phoneFormatted = contact.phoneFormatted || phone;
   const email = contact.email || 'info@experientialpathways.com';
-  const whatsapp = contact.whatsapp || '919257001999';
   const DEFAULT_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbx0jC0jhHGDUiX46btjnwvsN7PqcdBbzdBnLD65E_eHI3JQXwr_oRrfCSjN_e0Fhb6F/exec';
   const scriptUrl = contact.scriptUrl || DEFAULT_SCRIPT_URL;
 
@@ -206,15 +205,6 @@ export default function ContactPage() {
               onError={(e) => { e.target.src = 'gallery/contact/114.png'; }}
             />
             <p className="fw-bold">{email}</p>
-          </a>
-
-          <a href={`https://wa.me/${whatsapp}`} target="_blank" rel="noopener noreferrer" className="contact-card">
-            <img 
-              src="/gallery/contact/115.png" 
-              alt="WhatsApp / Phone"
-              onError={(e) => { e.target.src = 'gallery/contact/115.png'; }}
-            />
-            <p className="fw-bold">{phoneFormatted || phone}</p>
           </a>
 
           <img 
