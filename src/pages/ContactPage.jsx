@@ -229,23 +229,23 @@ export default function ContactPage() {
       {/* ===== Contact Form & Map Section ===== */}
       <section className="contact-form">
         <div className="container">
-          {/* Google Map */}
-          <div className="map">
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d114487.42465756039!2d73.03054325000001!3d26.2703594!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4085e077cb8384d7%3A0xd73127c925a4b9ed!2sExperiential%20Pathways!5e0!3m2!1sen!2sin!4v1770193104042!5m2!1sen!2sin"
-              width="100%" 
-              height="100%" 
-              style={{ border: 0 }} 
-              allowFullScreen="" 
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              title="Experiential Pathways Location"
-            />
-          </div>
+          <div className="contact-split">
+            {/* Google Map */}
+            <div className="map">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d114487.42465756039!2d73.03054325000001!3d26.2703594!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4085e077cb8384d7%3A0xd73127c925a4b9ed!2sExperiential%20Pathways!5e0!3m2!1sen!2sin!4v1770193104042!5m2!1sen!2sin"
+                width="100%" 
+                height="100%" 
+                style={{ border: 0, display: 'block' }} 
+                allowFullScreen="" 
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                title="Experiential Pathways Location"
+              />
+            </div>
 
-          {/* Form */}
-          <div className="form">
-            <div className="container">
+            {/* Form */}
+            <div className="form">
               {!submitted ? (
                 <form id="contactForm" onSubmit={handleSubmit} noValidate>
                   {/* Submission Error Banner */}
