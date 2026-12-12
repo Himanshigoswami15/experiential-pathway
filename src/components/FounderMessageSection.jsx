@@ -9,7 +9,7 @@ import React from 'react';
  *   - think-text (30% width) with "Message From" and "Our <br /> Founder" in Title Case serif typography (#756f4f)
  * - para-part:
  *   - Centered uppercase quote in "Times New Roman", Times, serif (#3b3500)
- *   - Signature: Sudarshan S. Deora (h4)
+ *   - Signature: Yogendra Singh Bhati (h4)
  *   - Flowing wavy line at bottom (.upper-image: /gallery/home-page/14.png)
  */
 export default function FounderMessageSection() {
@@ -190,7 +190,7 @@ export default function FounderMessageSection() {
               margin: 0
             }}
           >
-            Sudarshan S. Deora
+            Yogendra Singh Bhati
           </h4>
         </div>
       </div>
